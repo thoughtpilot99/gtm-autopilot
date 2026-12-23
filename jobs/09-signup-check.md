@@ -20,15 +20,6 @@ Where it stops: payment details, phone verification and anything that needs a re
 - Every place it was confusing or got stuck, with screenshots when ChatGPT can take them
 - Fixes, ranked by how many new customers each one probably affects
 
-## Example (made-up company)
-> 1. Signup form: 7 fields. "Company size" and "Phone" could wait until later.
-> 2. Confirmation email took about 2 minutes to arrive (check). Nothing on screen said to wait.
-> 3. Stuck: the empty dashboard does not say what to connect first.
-> **Fix 1:** add a "Connect your accounting software" button to the empty dashboard.
-
-## Watch it
-Recording coming soon: `recordings/09-signup-check.mp4`.
-
 ## What to check
 - Delete the test account afterwards so it does not count as a real signup.
 - Watch for steps ChatGPT found easy that a real person might not.

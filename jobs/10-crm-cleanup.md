@@ -19,13 +19,6 @@ Where it stops: it makes only the fixes you approved, one list at a time, and ne
 - A suggested fix for each record
 - A short summary: how many records have each problem
 
-## Example (made-up company)
-> **Summary:** 14 duplicate companies, 32 contacts with no email, 9 deals with no activity in 30 days, 4 deals past their close date, 3 companies under 30 people (in "Who we never sell to").
-> **Duplicate:** "Fieldline" and "Fieldline Inc" (same website). Fix: merge into "Fieldline", keep both contacts.
-
-## Watch it
-Recording coming soon: `recordings/10-crm-cleanup.mp4`.
-
 ## What to check
 - Duplicates: make sure two similar names are really the same company before merging.
 - Old deals: some are slow, not dead. Ask the deal owner before closing them.

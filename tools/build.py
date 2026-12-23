@@ -11,8 +11,6 @@ read = lambda p: open(os.path.join(ROOT, p), encoding="utf-8").read().strip()
 
 def job(path):
     t = read(os.path.relpath(path, ROOT))
-    t = re.sub(r"\n## Watch it\n.*?(?=\n## |\Z)", "\n", t, flags=re.S)       # videos are for GitHub readers only
-    t = re.sub(r"\n## Example \(made-up company\)\n.*?(?=\n## |\Z)", "\n", t, flags=re.S)  # keep examples out so ChatGPT never copies made-up facts
     t = re.sub(r"\[([^\]]+)\]\([^)]*\.md\)", r"\1", t)                         # file links mean nothing inside ChatGPT
     return re.sub(r"\n{3,}", "\n\n", t.replace("\n## ", "\n### ").replace("# Job", "## Job", 1))
 
@@ -27,12 +25,12 @@ for f in glob.glob(os.path.join(ROOT, "**", "*.md"), recursive=True):
     t = open(f, encoding="utf-8").read(); name = os.path.relpath(f, ROOT)
     if "\u2014" in t: problems.append(f"{name}: em dash")
     if re.search(r"coldiq", t, re.I): problems.append(f"{name}: mentions ColdIQ")
-    for link in re.findall(r"\]\(([^)#]+\.md)\)", t):
+    for link in re.findall(r"(?:\]\(|srcset=\"|src=\")([^)#\"]+\.(?:md|svg|png))", t):
         if not link.startswith("http") and not os.path.exists(os.path.join(os.path.dirname(f), link)):
             problems.append(f"{name}: broken link {link}")
 for j in jobs:
     t = read(os.path.relpath(j, ROOT))
-    for part in ["## What ChatGPT needs", "## The prompt", "## Hand it over", "## What you get back", "## Example (made-up company)", "## Watch it", "## What to check"]:
+    for part in ["## What ChatGPT needs", "## The prompt", "## Hand it over", "## What you get back", "## What to check"]:
         if part not in t: problems.append(f"{os.path.relpath(j, ROOT)}: missing '{part}'")
 instr = read("setup/project-instructions.md").split("---", 1)[1]
 if len(instr) > 8000: problems.append(f"project instructions are {len(instr)} characters; custom GPTs allow 8,000")

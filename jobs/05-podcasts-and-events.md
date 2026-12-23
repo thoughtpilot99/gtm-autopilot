@@ -19,13 +19,6 @@ Where it stops: before every submit button.
 - 5 short pitches with a topic for each
 - Event dates in the next 6 months, if public
 
-## Example (made-up company)
-> **1. The Close Podcast (made up)**: for controllers and finance leads at growing companies. Takes guests through a form on its site [source].
-> Pitch topic: "The first 90 days of a new controller: what to fix in the month-end close, and what to leave alone."
-
-## Watch it
-Recording coming soon: `recordings/05-podcasts-and-events.mp4`.
-
 ## What to check
 - Audience numbers: use only the ones with a source.
 - That each show is still running. Look at the date of the last episode.

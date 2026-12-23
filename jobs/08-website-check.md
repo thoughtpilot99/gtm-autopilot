@@ -20,13 +20,5 @@ Where it stops: it never submits a form on your site.
 - 5 changes, ranked, with new wording ready to paste
 - With computer use: what breaks or hides on a phone
 
-## Example (made-up company)
-> **First 5 seconds:** "Close faster" is clear, but not who it is for. A controller at a 200-person company cannot tell if this is for them or for public companies.
-> **Change 1:** headline from "Close faster with Brightline" to "Month-end close in 2 days, for finance teams of 50 to 500".
-> **On a phone:** the "Book a demo" button drops below 3 screens of text.
-
-## Watch it
-Recording coming soon: `recordings/08-website-check.mp4`.
-
 ## What to check
 - This is one reader's view. Test big changes before you make them for good.

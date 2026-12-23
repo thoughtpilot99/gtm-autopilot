@@ -20,18 +20,6 @@ Where it stops: demo booking forms, payment details, and any form that sends you
 - 3 talk tracks per competitor for sales calls
 - Anything they changed recently that you should react to
 
-## Example (made-up company)
-> **Battlecard: LedgerFlow (made up)**
-> - Sells to: small finance teams, 10 to 100 people
-> - Promise: "Never miss a close task"
-> - Pricing: from $300 a month, as shown on their pricing page on Dec 20 [source]
-> - Strong: cheap, quick to start
-> - Weak for our buyers: checklists only, no reconciliation
-> - Say on a call: "LedgerFlow tells you what is left to do. We show you that every account actually reconciles."
-
-## Watch it
-Recording coming soon: `recordings/07-competitor-teardown.mp4`.
-
 ## What to check
 - Pricing changes often. Check the date next to it.
 - Keep talk tracks honest. Never say something about a competitor you cannot link to.

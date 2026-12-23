@@ -19,16 +19,6 @@ Where it stops: captchas, paywalls, buying credits and anything on LinkedIn.
 - The search steps ChatGPT used, so you can repeat them next month
 - The 5 best companies to start with, and why
 
-## Example (made-up company)
-> | Company | Country | Size | Why it fits | Signal (date) | Fit | Timing |
-> |---|---|---|---|---|---|---|
-> | Fieldline | US | about 220 | B2B software, US, in range | Hiring a controller (job post, Dec 2) [source] | 5 | 5 |
-> | Copperleaf | UK | about 90 | B2B services, in range | Raised a Series A (Nov 18) [source] | 4 | 4 |
-> | Mapleworks | US | about 25 | Too small | none | 1 | 1 (removed: under 30 people) |
-
-## Watch it
-Recording coming soon: `recordings/04-lead-list.mp4`.
-
 ## What to check
 - Open 5 rows at random and check the website and the signal.
 - Do not buy emails until you agree with the fit scores. Frontal's rule: score fit before you pay for data.

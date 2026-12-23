@@ -24,17 +24,6 @@ One page per call:
 - **One thing to avoid** saying, and why
 - **The next step** to suggest at the end of the call
 
-## Example (made-up company)
-> **Northwind Payroll, 10:00, with Dana Cho (VP Finance)**
-> - The company: payroll software, about 180 people. Hired a new controller last month [source].
-> - Why now: a new controller is one of the triggers in "Who buys". Their first month-ends are the hardest.
-> - Ask: 1) How long did last month's close take? 2) What does the new controller want to fix first? 3) Who else signs off on new finance tools?
-> - Avoid: calling their current process "broken". The new controller may have built it.
-> - Next step: offer the 2-page close checklist and a 20-minute walkthrough with the controller.
-
-## Watch it
-Recording coming soon: `recordings/01-call-prep.mp4`.
-
 ## What to check
 - That the person's role is current. Public pages go out of date.
 - That the "news" is about the right company and not one with a similar name.

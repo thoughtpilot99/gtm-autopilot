@@ -20,15 +20,6 @@ Where it stops: it never schedules, sends or publishes.
 - Each one written for where it will be read
 - Nothing posted or sent
 
-## Example (made-up company)
-> **From the post** "Your new controller's first close will take 6 days. Here's how to make it 2."
-> - Opening line 1: "Month-end is where new controllers find out what they inherited."
-> - Carousel slide 1: "6 days to close the month?"
-> - Email subject: "The checklist for a new controller's first close"
-
-## Watch it
-Recording coming soon: `recordings/12-one-post-five-formats.mp4`.
-
 ## What to check
 - Read every draft out loud. Cut anything you would not say.
 - Spread them out over a few weeks so you are not repeating yourself.

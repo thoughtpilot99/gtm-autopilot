@@ -22,14 +22,6 @@ Where it stops: it only reads. It changes nothing.
 ## Make it run every week
 Ask ChatGPT: "Run job 11 every Monday at 8am and send me the result." ChatGPT sets it up as a scheduled task. The full prompt is in [`scheduled/monday-pipeline-report.md`](../scheduled/monday-pipeline-report.md) on GitHub.
 
-## Example (made-up company)
-> **Week of Dec 21:** 3 new deals, 2 moved to Proposal, 1 won (Copperleaf), 1 lost (reason: not recorded).
-> **At risk:** Oakbridge, no activity in 19 days.
-> **This week:** 1) Send Oakbridge the setup plan. 2) Book the controller call at Fieldline. 3) Ask why the lost deal was lost and record it.
-
-## Watch it
-Recording coming soon: `recordings/11-pipeline-report.mp4`.
-
 ## What to check
 - Totals against your CRM's own dashboard the first time.
 - Lost reasons: if they are empty, fix that in the CRM so next week's report is useful.

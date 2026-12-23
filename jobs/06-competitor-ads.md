@@ -20,15 +20,6 @@ Where it stops: it stays in the public ad libraries and never logs in to LinkedI
 - The gap: what your buyers care about that nobody is saying
 - 5 ad ideas for you, each with a headline and main text
 
-## Example (made-up company)
-> **Acme Close (made up), 3 angles:** speed ("2 days, not 6"), audit fear, "built for public companies".
-> **LedgerFlow (made up), 2 angles:** price, simple checklists.
-> **The gap:** neither talks about the new controller's first month-ends, which is when Brightline's buyers move.
-> **Your ad idea:** "New controller? Your first close does not have to take 6 days." Main text: one checklist, set up in a week, no rip-and-replace.
-
-## Watch it
-Recording coming soon: `recordings/06-competitor-ads.mp4`.
-
 ## What to check
 - Long-running ads are a hint, not proof, that an ad works.
 - Your ideas should never copy a competitor's words.

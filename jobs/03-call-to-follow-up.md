@@ -20,16 +20,6 @@ Where it stops: it makes only the updates you approved, and changes nothing else
 - Open questions and who should answer them
 - Risks to the deal, quoted from the call
 
-## Example (made-up company)
-> **Follow-up to Fieldline (draft):** "Sam, thanks for today. You said the first week of every month goes to chasing spreadsheets, and the new controller wants that down to 2 days by Q2. As agreed, I'll send the setup plan by Friday and we'll walk through it with Jo on the 14th."
->
-> **CRM updates to approve:** stage: Discovery done. Amount: not mentioned. Close date: not mentioned. People: Sam Ortiz (VP Finance, signs), Jo Lin (Controller, uses it).
->
-> **Risk:** "We might wait until after the audit." (Sam, near the end of the call)
-
-## Watch it
-Recording coming soon: `recordings/03-call-to-follow-up.mp4`.
-
 ## What to check
 - Dates and amounts. If the notes are unclear, ChatGPT should say "not mentioned", not guess.
 - That the email does not promise anything you did not agree on the call.

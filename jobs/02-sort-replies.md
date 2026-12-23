@@ -21,16 +21,6 @@ Where it stops: it shows you the list and waits for your yes before it clicks pa
 - A list of people who asked to unsubscribe, to remove from your sending tool
 - Follow-up dates for "not now" replies
 
-## Example (made-up company)
-> | Name | Company | Group | Said | Next step |
-> |---|---|---|---|---|
-> | Sam Ortiz | Fieldline | interested | "Send the checklist, and can we talk Thursday?" | Draft saved with 2 times |
-> | Priya Nair | Copperleaf | not now | "Mid-audit until March." | Follow up on March 10 |
-> | Lee Park | Oakbridge | wrong person | "Talk to our controller." | Draft asking for the name |
-
-## Watch it
-Recording coming soon: `recordings/02-sort-replies.mp4`.
-
 ## What to check
 - Read every draft before sending. Change anything that does not sound like you.
 - Make sure no unsubscribe request is left in a running sequence.
