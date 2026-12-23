@@ -6,7 +6,7 @@ Prefer one link you can open anywhere, or want to share it with your team? Build
 
 ## Steps
 1. In ChatGPT, open **GPTs**, then **Create**, then the **Configure** tab.
-2. **Name:** GTM Jobs by Frontal
+2. **Name:** GTM Autopilot
 3. **Description:** 12 everyday GTM jobs you can hand to AI: call prep, lead lists, competitor teardowns, ad research, CRM cleanup and content. By the Frontal team.
 4. **Instructions:** paste everything between the two lines in `setup/project-instructions.md`.
 5. **Knowledge:** upload the 3 files in `knowledge/`: `my-company.md` (filled in), `frontal-playbook.md` and `jobs.md`.

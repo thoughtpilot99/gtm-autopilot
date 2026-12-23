@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<h1 align="center">Hand It to ChatGPT</h1>
+<h1 align="center">GTM Autopilot</h1>
 
 <p align="center">
   <b>ChatGPT can now use your computer. Here are 12 GTM jobs you can hand over to it.</b><br>
